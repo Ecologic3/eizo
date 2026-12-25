@@ -1,0 +1,176 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Eizo</string>
+
+    <!-- Navigation tabs -->
+    <string name="nav_search">Hľadať</string>
+    <string name="nav_home">Domov</string>
+    <string name="nav_subscriptions">Odbery</string>
+    <string name="nav_history">História</string>
+    <string name="nav_settings">Nastavenia</string>
+
+    <!-- Common UI -->
+    <string name="action_retry">Skúsiť znova</string>
+    <string name="action_refresh">Obnoviť</string>
+    <string name="action_back">Späť</string>
+    <string name="action_close">Zavrieť</string>
+    <string name="action_cancel">Zrušiť</string>
+    <string name="action_clear">Vymazať</string>
+    <string name="action_reset">Resetovať</string>
+    <string name="action_confirm_clear">Potvrdiť vymazanie</string>
+    <string name="action_undo">Späť</string>
+    <string name="state_on">Zapnuté</string>
+    <string name="state_off">Vypnuté</string>
+    <string name="badge_live">NAŽIVO</string>
+    <string name="untitled_video">Bez názvu</string>
+    <string name="system_default">Predvolené systémom</string>
+    <string name="quality_auto">Automaticky</string>
+    <string name="quality_auto_active">Auto (%1$dp)</string>
+    <string name="speed_normal">1× (normálna)</string>
+    <string name="track_default">Predvolené</string>
+    <string name="track_audio_fallback">Zvuk %1$d</string>
+    <string name="track_captions_fallback">Titulky %1$d</string>
+
+    <!-- Home & Feeds -->
+    <string name="home_search_hint">Hľadať</string>
+    <string name="home_continue_watching">Pokračovať v sledovaní</string>
+    <string name="home_remaining_format">zostáva %1$s</string>
+    <string name="home_empty">Žiadne videá na zobrazenie.</string>
+    <string name="home_load_error">Nepodarilo sa načítať obsah.</string>
+    <string name="shelf_recommended">Odporúčané</string>
+    <string name="shelf_recommended_for_you">Odporúčané pre vás</string>
+    <string name="shelf_because_watched">Pretože ste pozerali: %1$s</string>
+    <string name="shelf_news">Správy</string>
+    <string name="shelf_music">Hudba</string>
+    <string name="shelf_live">Naživo</string>
+    <string name="shelf_results">Výsledky</string>
+    <string name="shelf_videos">Videá</string>
+
+    <!-- Subscriptions -->
+    <string name="subs_title">Odbery</string>
+    <string name="subs_followed_channels">Sledované kanály</string>
+    <string name="subs_latest_uploads">Najnovšie videá</string>
+    <string name="subs_empty">Zatiaľ žiadne odbery</string>
+    <string name="subs_load_error">Nepodarilo sa načítať odbery.</string>
+    <string name="action_follow">Sledovať</string>
+    <string name="action_following">Sledované</string>
+    <string name="action_subscribe">Odoberať</string>
+    <string name="action_subscribed">Odoberané</string>
+    <string name="status_channel_followed">Kanál pridaný do odberov</string>
+    <string name="status_channel_unfollowed">Kanál odstránený z odberov</string>
+
+    <!-- Search -->
+    <string name="search_placeholder">Hľadať videá...</string>
+    <string name="search_results_count">Výsledky (%1$d)</string>
+    <string name="search_recent">Nedávne vyhľadávania</string>
+    <string name="search_empty">Vyhľadávanie</string>
+    <string name="search_no_results">Žiadne výsledky pre „%1$s“.</string>
+    <string name="search_failed">Vyhľadávanie zlyhalo.</string>
+
+    <!-- History -->
+    <string name="history_title">História</string>
+    <string name="history_clear">Vymazať históriu</string>
+    <string name="history_empty">Zatiaľ žiadne pozreté videá</string>
+    <string name="history_watched">Dopozreté</string>
+    <string name="history_resume_from">od %1$s</string>
+
+    <!-- Channel -->
+    <string name="channel_default_title">Kanál</string>
+    <string name="channel_empty">Kanál neobsahuje žiadne videá.</string>
+    <string name="channel_load_error">Nepodarilo sa načítať kanál.</string>
+
+    <!-- Player -->
+    <string name="player_play">Prehrať</string>
+    <string name="player_pause">Pozastaviť</string>
+    <string name="player_next">Ďalšie</string>
+    <string name="player_quality">Kvalita</string>
+    <string name="player_speed">Rýchlosť</string>
+    <string name="player_captions">Titulky</string>
+    <string name="player_audio">Zvuk</string>
+    <string name="player_channel">Kanál</string>
+    <string name="player_chapters">Kapitoly</string>
+    <string name="player_info">Info</string>
+    <string name="player_stats">Štatistiky</string>
+    <string name="player_like">Páči sa</string>
+    <string name="player_dislike">Nepáči sa</string>
+    <string name="player_up_next">Ďalšie videá</string>
+    <string name="player_next_in">Ďalšie o %1$d s</string>
+    <string name="player_play_now">Prehrať teraz</string>
+    <string name="player_modal_quality">Kvalita videa</string>
+    <string name="player_modal_speed">Rýchlosť prehrávania</string>
+    <string name="player_modal_captions">Titulky</string>
+    <string name="player_modal_audio">Zvuková stopa</string>
+    <string name="player_modal_chapters">Kapitoly</string>
+    <string name="player_modal_info">Informácie o videu</string>
+    <string name="player_no_description">Bez popisu.</string>
+    <string name="player_error_stream">Nepodarilo sa načítať stream videa.</string>
+    <string name="player_error_unsupported">Nepodporovaný formát streamu.</string>
+    <string name="player_error_playback">Video sa nepodarilo prehrať (%1$s).</string>
+    <string name="player_error_load">Nepodarilo sa načítať video.</string>
+    <string name="sponsor_skipped">Preskočené: %1$s</string>
+    <string name="sponsor_cat_sponsor">Sponzor</string>
+    <string name="sponsor_cat_selfpromo">Sebapropagácia</string>
+    <string name="sponsor_cat_interaction">Pripomienka odberu</string>
+    <string name="sponsor_cat_intro">Intro</string>
+    <string name="sponsor_cat_outro">Outro</string>
+    <string name="sponsor_cat_music_offtopic">Nehudobná časť</string>
+    <string name="sponsor_cat_preview">Náhľad</string>
+    <string name="sponsor_cat_filler">Výplň</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Nastavenia</string>
+    <string name="settings_section_account">Účet</string>
+    <string name="settings_section_language">Jazyk a región</string>
+    <string name="settings_section_playback">Prehrávanie a zobrazenie</string>
+    <string name="settings_section_sponsorblock">SponsorBlock</string>
+    <string name="settings_section_history">História a súkromie</string>
+    <string name="settings_section_updates">Aktualizácie</string>
+    <string name="settings_account_signed_out">Hosť (bez účtu)</string>
+    <string name="settings_account_sign_in">Prihlásiť sa kódom Google TV</string>
+    <string name="settings_account_sign_out">Odhlásiť sa</string>
+    <string name="settings_account_switch">Prepnúť účet</string>
+    <string name="settings_account_code_title">Aktivuj na yt.be/activate</string>
+    <string name="settings_account_waiting">Čaká sa na potvrdenie...</string>
+    <string name="settings_ui_language">Jazyk aplikácie</string>
+    <string name="settings_content_language">Jazyk YouTube</string>
+    <string name="settings_content_country">Región YouTube</string>
+    <string name="settings_hide_shorts">Skryť Shorts</string>
+    <string name="settings_autoplay">Automaticky prehrať ďalšie video</string>
+    <string name="settings_default_quality">Predvolená kvalita</string>
+    <string name="settings_default_speed">Predvolená rýchlosť</string>
+    <string name="settings_captions">Titulky zapnuté</string>
+    <string name="settings_codec">Video kodek</string>
+    <string name="settings_codec_auto">Automaticky</string>
+    <string name="settings_codec_h264">Preferovať H.264</string>
+    <string name="settings_codec_vp9">Preferovať VP9</string>
+    <string name="settings_codec_no_av1">Vypnúť AV1</string>
+    <string name="settings_hdr">HDR prehrávanie</string>
+    <string name="settings_ryd">Return YouTube Dislike</string>
+    <string name="settings_overscan">Bezpečný okraj obrazovky</string>
+    <string name="settings_overscan_none">Žiadny</string>
+    <string name="settings_overscan_dp">%1$d dp</string>
+    <string name="settings_sponsor_enable">Automaticky preskakovať segmenty</string>
+    <string name="settings_clear_watch_history">Vymazať históriu sledovania</string>
+    <string name="settings_clear_search_history">Vymazať históriu vyhľadávania</string>
+    <string name="settings_reset_recommendations">Resetovať odporúčania</string>
+    <string name="settings_auto_check_updates">Kontrolovať pri spustení</string>
+    <string name="settings_check_updates">Skontrolovať aktualizácie</string>
+    <string name="settings_version">Verzia</string>
+    <string name="update_checking">Kontrolujem...</string>
+    <string name="update_up_to_date">Aktuálna verzia</string>
+    <string name="update_available">Dostupná aktualizácia %1$s</string>
+    <string name="update_install">Stiahnuť a nainštalovať</string>
+    <string name="update_downloading">Sťahujem %1$d%%</string>
+    <string name="update_failed">Kontrola aktualizácie zlyhala</string>
+
+    <!-- Status banners -->
+    <string name="status_watch_history_cleared">História sledovania vymazaná</string>
+    <string name="status_search_history_cleared">História vyhľadávania vymazaná</string>
+    <string name="status_recommendations_reset">Odporúčania resetované</string>
+    <string name="status_signed_in">Prihlásený ako %1$s</string>
+    <string name="status_signed_out">Odhlásený</string>
+    <string name="status_sign_in_failed">Prihlásenie zlyhalo</string>
+    <string name="status_liked">Páči sa mi</string>
+    <string name="status_disliked">Nepáči sa mi</string>
+    <string name="status_sign_in_required">Vyžaduje sa prihlásenie</string>
+</resources>

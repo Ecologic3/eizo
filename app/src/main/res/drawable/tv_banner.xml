@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="320dp"
+    android:height="180dp"
+    android:viewportWidth="320"
+    android:viewportHeight="180">
+
+    <!-- Deep obsidian TV canvas -->
+    <path
+        android:fillColor="#0D0F14"
+        android:pathData="M0,0h320v180h-320z" />
+
+    <!-- Subtle red atmospheric glow -->
+    <path
+        android:fillColor="#14FF1F36"
+        android:pathData="M0,0h165v180h-165z" />
+
+    <!-- Rounded red play emblem -->
+    <path
+        android:fillColor="#FF1F36"
+        android:pathData="M62,58h68c11.05,0 20,8.95 20,20v24c0,11.05 -8.95,20 -20,20h-68c-11.05,0 -20,-8.95 -20,-20v-24c0,-11.05 8.95,-20 20,-20z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M86,74 L114,90 L86,106 Z" />
+
+    <!-- Crisp geometric 'EIZO' wordmark -->
+    <!-- E -->
+    <path
+        android:fillColor="#F5F7FB"
+        android:pathData="M174,70h26v7h-18v9h15v7h-15v10h19v7h-27z" />
+    <!-- I -->
+    <path
+        android:fillColor="#F5F7FB"
+        android:pathData="M210,70h8v40h-8z" />
+    <!-- Z -->
+    <path
+        android:fillColor="#F5F7FB"
+        android:pathData="M228,70h28v7l-19,26h19v7h-29v-7l19,-26h-18z" />
+    <!-- O -->
+    <path
+        android:fillColor="#F5F7FB"
+        android:fillType="evenOdd"
+        android:pathData="M282,70c11.05,0 18,8.5 18,20s-6.95,20 -18,20 -18,-8.5 -18,-20 6.95,-20 18,-20zM282,77c-6.3,0 -10,5.2 -10,13s3.7,13 10,13 10,-5.2 10,-13 -3.7,-13 -10,-13z" />
+</vector>

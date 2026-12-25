@@ -1,0 +1,36 @@
+name: Feature Request
+description: Suggest an improvement or new feature for Eizo
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: summary
+    attributes:
+      label: Feature Summary
+      description: A short description of what you would like to add or improve.
+    validations:
+      required: true
+
+  - type: textarea
+    id: use_case
+    attributes:
+      label: Problem / Use Case
+      description: What limitation or friction on TV does this solve?
+    validations:
+      required: true
+
+  - type: textarea
+    id: behavior
+    attributes:
+      label: Proposed Behavior
+      description: How should this work with a TV D-pad remote?
+    validations:
+      required: false
+
+  - type: input
+    id: device_context
+    attributes:
+      label: Device / Remote Context (Optional)
+      placeholder: "e.g. Google TV Streamer, Fire TV remote"
+    validations:
+      required: false
